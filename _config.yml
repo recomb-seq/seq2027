@@ -128,10 +128,10 @@ main_navigation:
 # Custom variables
 deadlines:
   abstract_submission: "January 25, 2027, 23:59 AoE"
-  paper_submission: "January 30, 2027, 23:59 AoE"
-  author_notification: "February 28, 2027"
-  poster_and_short_talk_submission: "TBA"
-  poster_and_short_talk_notification: "TBA"
+  paper_submission: "Feburary 1, 2027, 23:59 AoE"
+  author_notification: "March 8, 2027"
+  poster_and_short_talk_submission: "April 5, 2027, 23:59 AoE"
+  poster_and_short_talk_notification: "Shortly after the submission deadline"
   conference_dates: "15-16 May 2026"
 
 links:
